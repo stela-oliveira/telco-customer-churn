@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-kNN_Churn.py
-Segue exatamente o padrão de knn.py do professor.
-"""
-
 import pickle
 
 with open('churn.pkl', 'rb') as f:
@@ -14,7 +8,7 @@ X_churn_teste.shape, y_churn_teste.shape
 
 from sklearn.neighbors import KNeighborsClassifier
 
-knn_churn = KNeighborsClassifier(n_neighbors=5)   # default 3 ou 5, conforme o slide
+knn_churn = KNeighborsClassifier(n_neighbors=5)   # default, tentei com 3, 7, 9, e o resultado foi praticamente o mesmo ou pior
 knn_churn.fit(X_churn_treinamento, y_churn_treinamento)
 
 previsoes = knn_churn.predict(X_churn_teste)
