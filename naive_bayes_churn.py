@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Naive_Bayes_Churn.py
-Segue exatamente o padrão de naive_bayes.py do professor.
-"""
-
 from sklearn.naive_bayes import GaussianNB
 import pickle
 
@@ -30,9 +24,7 @@ print('Accuracy Naive Bayes:', accuracy_score(y_churn_teste, previsoes))
 print('Matriz de confusão:\n', confusion_matrix(y_churn_teste, previsoes))
 print(classification_report(y_churn_teste, previsoes))
 
-# OBS: o yellowbrick (usado pelo professor) tem incompatibilidade conhecida
-# com versões recentes do scikit-learn. Usamos o ConfusionMatrixDisplay nativo,
-# que mostra exatamente a mesma informação.
+# o yellowbrick tem incompatibilidade com versões recentes do scikit-learn por isso foi usado o ConfusionMatrixDisplay
 from sklearn.metrics import ConfusionMatrixDisplay
 import matplotlib.pyplot as plt
 
