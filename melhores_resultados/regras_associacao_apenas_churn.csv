@@ -1,0 +1,22 @@
+antecedents,consequents,support,confidence,lift
+"frozenset({'Contract=Month-to-month', 'InternetService=Fiber optic', 'PaymentMethod=Electronic check'})","frozenset({'PhoneService=Yes', 'Churn=Yes'})",0.11202612523072554,0.603672532517215,2.5024518225537054
+"frozenset({'Contract=Month-to-month', 'InternetService=Fiber optic', 'PaperlessBilling=Yes'})","frozenset({'PhoneService=Yes', 'Churn=Yes'})",0.13658952151071987,0.5695677915926585,2.3610747240653875
+"frozenset({'PaymentMethod=Electronic check', 'InternetService=Fiber optic', 'PaperlessBilling=Yes'})","frozenset({'PhoneService=Yes', 'Churn=Yes'})",0.10166122391026551,0.5571984435797664,2.3097990807135345
+"frozenset({'Contract=Month-to-month', 'InternetService=Fiber optic', 'PhoneService=Yes', 'PaymentMethod=Electronic check'})",frozenset({'Churn=Yes'}),0.11202612523072554,0.603672532517215,2.274834481818483
+"frozenset({'Contract=Month-to-month', 'InternetService=Fiber optic', 'PaymentMethod=Electronic check'})",frozenset({'Churn=Yes'}),0.11202612523072554,0.603672532517215,2.274834481818483
+"frozenset({'Contract=Month-to-month', 'InternetService=Fiber optic'})","frozenset({'PhoneService=Yes', 'Churn=Yes'})",0.16498651142978843,0.5460526315789473,2.263595458628915
+"frozenset({'InternetService=Fiber optic', 'PaymentMethod=Electronic check'})","frozenset({'PhoneService=Yes', 'Churn=Yes'})",0.12054522220644612,0.5322884012539185,2.2065374985469974
+"frozenset({'PaymentMethod=Electronic check', 'Contract=Month-to-month', 'PhoneService=Yes', 'PaperlessBilling=Yes'})",frozenset({'Churn=Yes'}),0.10464290785176772,0.581230283911672,2.1902647884376165
+"frozenset({'PaymentMethod=Electronic check', 'Contract=Month-to-month', 'PaperlessBilling=Yes'})","frozenset({'PhoneService=Yes', 'Churn=Yes'})",0.10464290785176772,0.5275590551181103,2.186932563388376
+"frozenset({'PaymentMethod=Electronic check', 'Contract=Month-to-month', 'PaperlessBilling=Yes'})",frozenset({'Churn=Yes'}),0.11443986937384637,0.5769506084466715,2.1741375790743214
+"frozenset({'Contract=Month-to-month', 'InternetService=Fiber optic', 'PhoneService=Yes', 'PaperlessBilling=Yes'})",frozenset({'Churn=Yes'}),0.13658952151071987,0.5695677915926585,2.1463167234815907
+"frozenset({'Contract=Month-to-month', 'InternetService=Fiber optic', 'PaperlessBilling=Yes'})",frozenset({'Churn=Yes'}),0.13658952151071987,0.5695677915926585,2.1463167234815907
+"frozenset({'PaymentMethod=Electronic check', 'InternetService=Fiber optic', 'PaperlessBilling=Yes'})",frozenset({'Churn=Yes'}),0.10166122391026551,0.5571984435797664,2.0997049963254653
+"frozenset({'PaymentMethod=Electronic check', 'PhoneService=Yes', 'InternetService=Fiber optic', 'PaperlessBilling=Yes'})",frozenset({'Churn=Yes'}),0.10166122391026551,0.5571984435797664,2.0997049963254653
+"frozenset({'Contract=Month-to-month', 'InternetService=Fiber optic'})",frozenset({'Churn=Yes'}),0.16498651142978843,0.5460526315789473,2.057703950888457
+"frozenset({'Contract=Month-to-month', 'InternetService=Fiber optic', 'PhoneService=Yes'})",frozenset({'Churn=Yes'}),0.16498651142978843,0.5460526315789473,2.057703950888457
+"frozenset({'Contract=Month-to-month', 'PhoneService=Yes', 'PaymentMethod=Electronic check'})",frozenset({'Churn=Yes'}),0.128780349282976,0.5414925373134327,2.0405200322624433
+"frozenset({'Contract=Month-to-month', 'PaymentMethod=Electronic check'})",frozenset({'Churn=Yes'}),0.14113303989777085,0.5372972972972974,2.0247110031379694
+"frozenset({'InternetService=Fiber optic', 'PaymentMethod=Electronic check'})",frozenset({'Churn=Yes'}),0.12054522220644612,0.5322884012539185,2.0058358534143115
+"frozenset({'PhoneService=Yes', 'InternetService=Fiber optic', 'PaymentMethod=Electronic check'})",frozenset({'Churn=Yes'}),0.12054522220644612,0.5322884012539185,2.0058358534143115
+"frozenset({'PaymentMethod=Electronic check', 'PhoneService=Yes', 'PaperlessBilling=Yes'})",frozenset({'Churn=Yes'}),0.11245208007951157,0.5006321112515802,1.8865446546521558
